@@ -9,6 +9,7 @@
   src: url(/fonts/NimbusSanL-Regu.ttf); /* url of the font */
 }
 
+
 /*simple set-up*/
 html {
   box-sizing: border-box;
@@ -47,9 +48,15 @@ a:focus, a:hover {
 .whole-page {
     display: grid;
     grid-template-columns:80px 20fr 80px;
-    grid-template-rows: 100vh;
-    align-items: center;
-    justify-content: center;
+    min-height 100vh;
+    align-items: start;
+}
+
+.layout-centered {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
 }
 
 .page-content {
@@ -57,16 +64,27 @@ a:focus, a:hover {
     font-family: bagnard;
     font-size: 2.5rem;
     line-height: 3rem;
-    background-color: rgb(255, 153, 153);
+    background-color: rgb(255, 255, 255);
+    padding: 4rem;
 }
 
-.page-content p, h1 {
-    margin:4rem;
+.page-content h1 {
+    margin: 4rem;
+    font-family: Nimbus-reg;
 }
 
 .page-content h2 {
-    margin:2rem 6rem;
+    margin: 6rem 4rem 0rem;
 }
+
+.page-content p {
+    margin: 1rem 0rem 0rem 4rem;
+}
+
+.about-content p {
+    margin: 1.5rem 0; 
+}
+
 
 
 
