@@ -1,7 +1,19 @@
+/* fonts */
+@font-face {
+  font-family: Nimbus-reg; /* set name */
+  src: url(/fonts/AlphaLyrae-Medium.woff); /* url of the font */
+}
+
+@font-face {
+  font-family: bagnard; /* set name */
+  src: url(/fonts/NimbusSanL-Regu.ttf); /* url of the font */
+}
+
 /*simple set-up*/
 html {
   box-sizing: border-box;
-  font-size: 16px;
+  font-size: 1rem;
+  line-height: 1em;
 }
 
 *, *:before, *:after {
@@ -11,7 +23,6 @@ html {
 body, h1, h2, h3, h4, h5, h6, p, ol, ul {
   margin: 0;
   padding: 0;
-  font-weight: normal;
 }
 
 ol, ul {
@@ -23,10 +34,39 @@ img {
   height: auto;
 }
 
-/*top-menu start*/
-
-.top-menu {
-    font-size: 3em;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-/*top-menu end*/
+a:focus, a:hover {
+    background-color: rgb(217, 217, 255);
+}                   
+
+
+.whole-page {
+    display: grid;
+    grid-template-columns:80px 20fr 80px;
+    grid-template-rows: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-content {
+    grid-column: 2 / 3;
+    font-family: bagnard;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    background-color: rgb(255, 153, 153);
+}
+
+.page-content p, h1 {
+    margin:4rem;
+}
+
+.page-content h2 {
+    margin:2rem 6rem;
+}
+
+
+
