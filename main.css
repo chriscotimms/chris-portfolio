@@ -136,6 +136,7 @@ a:focus, a:hover {
 
 .page-content article {
   padding: 0rem;
+  padding-bottom: 2rem;
 }
 
 /*projects*/
@@ -143,7 +144,7 @@ a:focus, a:hover {
 
 /*about*/
 .about-content {
-    margin: 1rem 1rem 0rem 1rem; 
+    margin: 0rem 0rem 0rem 0rem; 
 }
 
 .about-content p {
